@@ -1,0 +1,1 @@
+{"name": "dAiLY Planner", "short_name": "dAiLY", "start_url": "./index.html", "display": "standalone", "background_color": "#fcf7f3", "theme_color": "#fcf7f3", "icons": [{"src": "icon.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}], "id": "./", "scope": "./"}
